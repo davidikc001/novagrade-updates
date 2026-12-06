@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
-  "url": "https://github.com/davidikc001/novagrade-updates/releases/download/v1.0.4/web.zip",
-  "checksum": "5072c86d898c2342f85a5ec02064a6660f272fd4713b65c3c43d7444acf8c0df",
-  "size": 2582174,
+  "version": "1.0.5",
+  "url": "https://github.com/davidikc001/novagrade-updates/releases/download/v1.0.5/web.zip",
+  "checksum": "16e957a5a4ea66527de94ac57890b6260f15567a6f5a5a5df5759a2a0bd46c3f",
+  "size": 2581812,
   "minNativeVersion": "1.0.0"
 }
